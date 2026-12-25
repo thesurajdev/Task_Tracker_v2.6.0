@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Today’s tasks and upcoming reminders at a glance.">
+  <title>Task Tracker — Today</title>
+  <link rel="stylesheet" href="newtab.css">
+  <link rel="stylesheet" href="task-form.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="privacy-notice.css">
+</head>
+<body>
+  <main class="newtab-shell">
+    <header class="newtab-header">
+      <a class="newtab-brand" href="newtab.html" aria-label="Task Tracker home"><span class="newtab-mark">✓</span><span>Task Tracker</span></a>
+      <div class="newtab-header-actions"><span class="local-save-label"><i></i> Saved locally</span><a class="dashboard-link" href="dashboard.html">Open dashboard <span>↗</span></a></div>
+    </header>
+    <section class="welcome-row">
+      <div><p class="newtab-eyebrow">YOUR DAY, IN FOCUS</p><h1 id="today-heading">Today’s tasks<span>.</span></h1><p class="today-date" id="today-date"></p></div>
+      <div class="clock-box"><span>LOCAL TIME</span><strong id="live-clock">10:00 AM</strong></div>
+    </section>
+
+    <div class="newtab-main-grid">
+      <section class="task-section today-section" aria-labelledby="today-section-title">
+        <div class="section-heading"><div><span class="section-kicker">FOCUS NOW</span><h2 id="today-section-title">Today</h2></div><span class="task-count" id="today-count">0 tasks</span></div>
+        <div class="newtab-task-list" id="today-list" tabindex="0" aria-label="Today and overdue tasks"><div class="list-empty">Nothing scheduled for today.</div></div>
+      </section>
+      <section class="task-section upcoming-section" aria-labelledby="upcoming-section-title">
+        <div class="section-heading"><div><span class="section-kicker">WHAT’S NEXT</span><h2 id="upcoming-section-title">Upcoming</h2></div><span class="task-count" id="upcoming-count">0 tasks</span></div>
+        <div class="newtab-task-list" id="upcoming-list" tabindex="0" aria-label="Upcoming tasks"><div class="list-empty">No upcoming tasks.</div></div>
+      </section>
+    </div>
+
+    <section class="newtab-bottom-bar">
+      <div class="notification-note" id="notification-note">Popup reminders are managed in Settings.</div>
+      <button class="newtab-add-button" id="add-task-button" type="button"><span>＋</span> Add task</button>
+    </section>
+    <footer class="newtab-footer"><span>Keep your day moving.</span><span class="newtab-footer-links"><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span>Developed by <strong>Suraj Dev</strong> <span aria-hidden="true">·</span> <a href="https://surajdev.com" target="_blank" rel="noopener noreferrer">surajdev.com</a></span></footer>
+  </main>
+
+  <div id="task-form-root"></div>
+  <div class="newtab-toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="task-utils.js"></script>
+  <script src="privacy-notice.js"></script>
+  <script src="attachments.js"></script>
+  <script src="task-form.js"></script>
+  <script src="newtab.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+:root{--tt-accent:#f17850;--tt-accent-dark:#df6540;--tt-ink:#172033;--tt-muted:#748094;--tt-line:#e7ebf1;--tt-surface:#fff;--tt-bg:#f4f6fa;--tt-danger:#c74444}
+.tt-form-backdrop,.tt-category-backdrop{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(9,17,31,.62);backdrop-filter:blur(8px)}
+.tt-form-backdrop[hidden],.tt-category-backdrop[hidden]{display:none!important}
+.tt-form-dialog,.tt-category-dialog{width:min(100%,650px);max-height:min(92vh,900px);overflow:auto;background:#fff;color:var(--tt-ink);border:1px solid rgba(255,255,255,.7);border-radius:22px;box-shadow:0 28px 90px rgba(9,17,31,.3);padding:28px}
+.tt-form-header,.tt-category-header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:22px}
+.tt-form-kicker{display:block;color:var(--tt-accent-dark);font-size:10px;font-weight:800;letter-spacing:.16em;margin-bottom:7px}
+.tt-form-header h2,.tt-category-header h2{font-size:25px;line-height:1.15;letter-spacing:-.035em;margin:0;color:#182238}
+.tt-form-header p,.tt-category-header p{margin:7px 0 0;font-size:13px;line-height:1.5;color:#7c8799}
+.tt-close{display:grid;place-items:center;width:34px;height:34px;flex:0 0 34px;border:1px solid #e8ebf1;border-radius:11px;background:#f8f9fb;color:#607087;font-size:22px;cursor:pointer}
+.tt-close:hover{background:#fff0eb;color:#b95437;border-color:#ffd5c8}
+#task-form{display:grid;gap:17px}
+.tt-field{display:grid;gap:7px;min-width:0;color:#303d53;font-size:12px;font-weight:750}
+.tt-field>span,.tt-field-head>span{display:block}
+.tt-field b{color:#d95d42}
+.tt-field input:not([type=checkbox]):not([type=file]),.tt-field select,.tt-field textarea,.tt-category-add-form input,.tt-category-manager-row input{width:100%;box-sizing:border-box;border:1px solid #dfe5ed;border-radius:11px;background:#fbfcfe;padding:12px 13px;color:#1e293b;font-family:inherit;font-size:13px;font-weight:500;line-height:1.45;outline:none;transition:border-color .15s,box-shadow .15s,background .15s}
+.tt-field input:focus,.tt-field select:focus,.tt-field textarea:focus,.tt-category-add-form input:focus,.tt-category-manager-row input:focus{border-color:#f19a7e;background:#fff;box-shadow:0 0 0 3px rgba(241,120,80,.13)}
+.tt-field textarea{resize:vertical;min-height:108px;font-family:inherit;font-size:13px;font-weight:500;line-height:1.55}
+.tt-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tt-field-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.tt-link-button{border:0;background:none;color:#d96645;font-size:11px;font-weight:750;cursor:pointer;padding:5px 0}
+.tt-link-button:hover{text-decoration:underline}
+.tt-category-options{display:flex;flex-wrap:wrap;gap:7px;min-height:30px}
+.tt-category-choice{position:relative;display:inline-flex;align-items:center;cursor:pointer}
+.tt-category-choice input{position:absolute;opacity:0;inset:auto}
+.tt-category-choice span{display:inline-flex;align-items:center;border:1px solid #e1e7ef;border-radius:999px;background:#f8fafc;padding:7px 11px;color:#68758a;font-size:11px;font-weight:650;transition:.15s}
+.tt-category-choice input:checked+span{background:#fff0eb;border-color:#f5b39f;color:#a9472b;box-shadow:inset 0 0 0 1px rgba(241,120,80,.08)}
+.tt-category-choice input:focus-visible+span{outline:3px solid rgba(241,120,80,.22)}
+.tt-muted{font-size:12px;color:#929cad;font-weight:500}
+.tt-attachment-area{border:1px dashed #cfd7e2;border-radius:13px;background:#fafbfd;padding:12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;transition:.15s}
+.tt-attachment-area.dragover{border-color:#ef987b;background:#fff4ef}
+.tt-attach-button{border:1px solid #ead1c9;background:#fff;color:#b65438;border-radius:9px;padding:8px 10px;font-size:11px;font-weight:750;cursor:pointer}
+.tt-attach-button:hover{background:#fff0eb}
+.tt-attachment-hint{font-size:10px;color:#8893a5}
+.tt-attachment-list{display:grid;gap:6px;width:100%}
+.tt-attachment-chip{display:flex;align-items:center;gap:8px;min-width:0;border:1px solid #edf0f4;border-radius:9px;background:#fff;padding:7px 8px}
+.tt-attachment-icon{display:grid;place-items:center;width:22px;height:22px;border-radius:6px;background:#fff0eb;color:#ce6849;font-size:12px;flex:0 0 auto}
+.tt-attachment-name{font-size:11px;font-weight:650;color:#3a465b;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
+.tt-attachment-chip small{font-size:10px;color:#98a1af;white-space:nowrap}
+.tt-attachment-chip button{border:0;background:transparent;color:#a1aab6;font-size:17px;cursor:pointer;padding:0 4px}
+.tt-attachment-chip button:hover{color:var(--tt-danger)}
+.tt-form-error{margin:0;min-height:0;color:#c74444;font-size:12px;font-weight:650}
+.tt-form-error:empty{display:none}
+.tt-form-actions{display:flex;align-items:center;gap:10px;padding-top:5px}
+.tt-actions-spacer{flex:1}
+.tt-save-button,.tt-category-add-form button,.tt-category-footer button{border:0;border-radius:10px;background:var(--tt-accent);color:#271a17;padding:11px 17px;font-size:12px;font-weight:800;cursor:pointer;box-shadow:0 5px 14px rgba(241,120,80,.18)}
+.tt-save-button:hover,.tt-category-add-form button:hover,.tt-category-footer button:hover{background:#ff916e}
+.tt-save-button:disabled{opacity:.6;cursor:wait}
+.tt-cancel-button,.tt-delete-button{border:1px solid #e4e8ee;border-radius:10px;background:#fff;color:#667286;padding:10px 14px;font-size:12px;font-weight:700;cursor:pointer}
+.tt-delete-button{color:#bb4141;border-color:#f1d7d7;margin-right:auto}
+.tt-delete-button:hover{background:#fff4f4}
+.tt-category-dialog{width:min(100%,560px)}
+.tt-category-manager-list{display:grid;gap:8px;max-height:330px;overflow:auto;margin:5px 0 18px}
+.tt-category-manager-row{display:grid;grid-template-columns:9px minmax(0,1fr) auto auto 30px;align-items:center;gap:8px}
+.tt-category-dot{width:8px;height:8px;border-radius:50%;background:#e98a68}
+.tt-category-manager-row input{min-width:0;padding:9px 10px;font-size:12px}
+.tt-category-manager-row small{white-space:nowrap;color:#8d97a6;font-size:10px}
+.tt-category-save,.tt-category-remove{height:31px;border-radius:8px;border:1px solid #e4e8ee;background:#fff;color:#667286;font-size:11px;font-weight:700;cursor:pointer}
+.tt-category-save{padding:0 10px}
+.tt-category-save:hover{color:#b65438;border-color:#f0b8a6;background:#fff6f2}
+.tt-category-remove{font-size:18px;color:#bb4141}
+.tt-category-remove:hover{background:#fff4f4;border-color:#f0caca}
+.tt-category-add-form{display:flex;gap:9px}
+.tt-category-add-form input{flex:1;min-width:0}
+.tt-category-add-form button{white-space:nowrap}
+.tt-category-footer{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid #edf0f4;margin-top:18px;padding-top:15px}
+.tt-category-footer span{font-size:10px;line-height:1.4;color:#8b95a4}
+.tt-category-footer button{padding:9px 16px}
+.tt-category-message{font-size:11px;color:#ba5740;margin:8px 0 0}
+@media(max-width:620px){.tt-form-backdrop,.tt-category-backdrop{padding:10px;align-items:end}.tt-form-dialog,.tt-category-dialog{max-height:94vh;border-radius:20px 20px 12px 12px;padding:21px 17px}.tt-form-grid{grid-template-columns:1fr}.tt-form-actions{flex-wrap:wrap}.tt-delete-button{margin-right:0}.tt-actions-spacer{flex:1}.tt-category-manager-row{grid-template-columns:8px minmax(0,1fr) auto 29px}.tt-category-manager-row small{display:none}.tt-category-add-form{flex-direction:column}.tt-category-add-form button{align-self:flex-end}}
+
+.tt-form-dialog button:focus-visible,.tt-category-dialog button:focus-visible,.tt-form-dialog a:focus-visible{outline:3px solid rgba(241,120,80,.28);outline-offset:2px}
